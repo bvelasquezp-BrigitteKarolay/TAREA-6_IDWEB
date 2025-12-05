@@ -1,0 +1,2 @@
+Nombre: "krina", Edad: "28"
+Nombre: "x", Edad: "34"
